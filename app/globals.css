@@ -54,3 +54,4 @@ h1 { font-size:clamp(1.9rem,4.5vw,3.2rem); letter-spacing:-.03em; }
 .cursor { animation:blink 1s steps(1) infinite; }
 @keyframes blink { 50% { opacity:0; } }
 @media (prefers-reduced-motion: reduce) { .cursor { animation:none; } }
+.portrait { width:11rem; height:11rem; border-radius:50%; object-position:top; }
