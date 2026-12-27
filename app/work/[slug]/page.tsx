@@ -18,3 +18,4 @@ export default async function Project({ params }: { params: Promise<{ slug: stri
     </>
   );
 }
+export function generateStaticParams() { return projects.map((p) => ({ slug: p.slug })); }
